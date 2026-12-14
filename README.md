@@ -70,3 +70,10 @@ The application will open in your default web browser.
 ## Database
 
 This project uses SQLite
+
+## 🚀 Live Demo
+
+Experience the TechNova Employee Management System:
+
+**[Click Here to Open Live Demo](https://technova-employee-management-system.streamlit.app/)
+
