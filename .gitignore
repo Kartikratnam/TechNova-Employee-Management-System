@@ -1,0 +1,9 @@
+﻿__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+technova_backup_before_testing.db.db
+*.sqbpro
+app_before_connection_improvement.py
