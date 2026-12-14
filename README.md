@@ -43,8 +43,8 @@ TechNova_Employee_Management/
 |-- menu_practice.py
 |-- python_sql_practice.py
 |-- technova.db
-|-- technova_backup_before_testing.db.db
 |-- README.md
+|-- requirements.txt
 ```
 
 ## Installation
@@ -56,7 +56,7 @@ Install Python on your computer.
 ### 2. Install Required Libraries
 
 ```bash
-py -m pip install streamlit pandas
+py -m pip install -r requirements.txt
 ```
 
 ### 3. Run the Application
@@ -69,42 +69,4 @@ The application will open in your default web browser.
 
 ## Database
 
-This project uses SQLite to store employee information.
-
-The employees table contains:
-
-- Employee ID
-- Employee Name
-- Age
-- Department
-- Salary
-
-## Project Testing
-
-The application was tested for:
-
-- Dashboard metrics
-- Employee directory and search
-- Department filtering
-- Add, update, edit, and delete operations
-- Department-wise salary reports
-- Salary distribution reports
-- Database backup verification
-
-## Learning Outcomes
-
-Through this project, I practiced:
-
-- Python fundamentals and functions
-- SQLite database connectivity
-- SQL CRUD operations
-- SQL aggregation and filtering
-- Streamlit dashboard development
-- Pandas data handling
-- Application testing and debugging
-
-## Project Status
-
-**Local Development and Testing Completed**
-
-This project was developed as a practical Python learning project.
+This project uses SQLite
